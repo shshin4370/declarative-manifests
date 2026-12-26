@@ -95,7 +95,7 @@ spec:
           timeoutSeconds: 1
         resources:
           limits:
-            memory: 1Gi
+            memory: 256Mi
         securityContext:
           privileged: false
           runAsNonRoot: true
